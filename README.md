@@ -1,58 +1,74 @@
-# Applied AI portfolio
+# Applied AI Portfolio
 
-Case studies of the business systems I have built with AI tools for my own companies: what each one is, how it was built, what stack it runs on, and its real status. Source code for proprietary products stays private; the reusable engineering is published in the repos linked below.
+Commercial applications of AI across enterprise technology contracting, SaaS and digital media, founded and directed by Katherine Setaro.
 
-Status labels: **Live** (in production and public), **In use** (running internally), **Pre-launch** (built, not yet open to users), **In development**, **Inactive**.
-
-## Public repositories
-
-| Repo | What it shows | Status |
+| Application | Business | Status |
 |---|---|---|
-| [multi-agent-content-ops](https://github.com/katherinesetaro/multi-agent-content-ops) | Chief of Staff orchestrator, 8 specialist and reviewer subagents, rule-injection hooks, work board | In use |
-| [seamless-loop-video](https://github.com/katherinesetaro/seamless-loop-video) | Optical-flow video looping, RIFE / Demucs / Real-ESRGAN on Modal GPUs, streaming-spec gate, QA measurements | In use |
-| [short-form-video-pipeline](https://github.com/katherinesetaro/short-form-video-pipeline) | Script to TTS to word-timed vertical video; reel builder with safe-zone gates; budget-capped image-to-video client | In use |
-| [reverse-context](https://github.com/katherinesetaro/reverse-context) | Repo or website URL to LLM-ready context, no model key needed | In use |
+| **[KNS Solutions](https://www.getkns-solutions.com)** | Enterprise technology contracting and AI infrastructure sourcing | Live |
+| **[KANSIQ](https://www.kansiq.com)** | Partnership development for small businesses and creators | Website and products: live<br>SaaS platform: built, pre-launch |
+| **[BF Beauty Studio](https://www.youtube.com/@bfbeautystudio)** | AI-enabled media production and monetized YouTube channel | Live |
+
+## Operational scale
+
+Across the three brands, a founder-directed AI production and marketing operation delivers approximately 30 original content deliverables each week. It combines specialized agents, multimodal production, automated workflows, independent quality assurance and platform-specific optimization.
+
+| Brand | Production cadence | Weekly volume |
+|---|---|---|
+| **BF Beauty Studio** | Two distinct long-form ambient streaming videos and one YouTube Short daily | 21 |
+| **KANSIQ** | One original carousel or Reel daily, distributed across multiple social platforms | 7 |
+| **KNS Solutions** | Two LinkedIn thought leadership posts weekly, focused primarily on applied AI, emerging AI technologies, enterprise technology and AI infrastructure | 2 |
+| **Total** | Original content, excluding cross-platform distribution | **Approximately 30** |
 
 ## Case studies
 
-### 1. KANSIQ Platform: "An AI partner that remembers every deal"
-**Status: Pre-launch (private repository).** The public site lists it as coming soon with an early-access list.
+### 1. KNS Solutions
+**Live:** [www.getkns-solutions.com](https://www.getkns-solutions.com)
 
-A member workspace for small businesses and creators who want partnerships with larger companies. Built as a Next.js app on Vercel with Supabase for auth and data. The design turns each tool of the KANSIQ Partnership Bundle into an app module, with AI agents doing the research and drafting steps and the member reviewing and choosing; five buyer-persona agents and per-member memory are specified and in development. Private repo: 36 commits between July and November 2026 across a `main` and a `platform-v1` branch. Member routes are switched off in production behind a waitlist redirect until launch.
+KNS Solutions supports federal, healthcare and enterprise organizations with enterprise technology contracting and AI infrastructure sourcing. It is a certified SDVOSB, WOSB and VOSB contracting partner.
 
-*Not published:* product logic, prompts, persona definitions, schema.
+**AI application.** OpenAI is the operating environment for federal solicitation analysis, RFQ management, quotation development, company governance, market intelligence and B2B marketing. Deliverables receive independent AI review before executive approval.
 
-### 2. kansiq.com: company and product site
-**Status: Live** at [www.kansiq.com](https://www.kansiq.com).
+**Stack.** ChatGPT, custom GPTs, Codex, Squarespace.
 
-Landing page and sales site for the KANSIQ Partnership Bundle ("Find. Qualify. Pitch. Partner."), served from the same Next.js app on Vercel. Work includes Open Graph link previews, canonical URL, `robots.txt` and `sitemap.xml`, a privacy policy based on an audit of the site's real cookies, forms and third parties, a compact video sales card, buy buttons routed to the checkout provider, and member routes redirected to the waitlist pop-up. Deployed with the Vercel CLI after a local production build.
+### 2. KANSIQ
+**Live:** [www.kansiq.com](https://www.kansiq.com) · **SaaS platform:** built, pre-launch
 
-### 3. getkns-solutions.com: KNS Solutions
-**Status: Live** at [www.getkns-solutions.com](https://www.getkns-solutions.com).
+KANSIQ helps small businesses and creators win partnerships with larger companies.
 
-KNS Solutions supplies high-compute AI infrastructure to highly regulated environments (federal, enterprise and healthcare). Its site presents it as "a verified SDVOSB, WOSB, and VOSB strategic partner supporting enterprise, healthcare, and public-sector operations" (from the live site). Designed and built on Squarespace by me, with parts updated through ChatGPT Codex, including the capability content. The site presents six IT hardware categories and four service pillars (Responsive Sourcing, Authorized Product Access, Clear Documentation, Coordinated Fulfillment).
+- **Website and digital products (live).** The KANSIQ Partnership Bundle is a partnership system with 13 tools, a Target 100 Company Builder and 10 outreach emails: *Find. Qualify. Pitch. Partner.*
+- **AI-powered SaaS platform (built, pre-launch).** A secure member workspace that extends the partnership system into an AI-enabled application: *An AI partner that remembers every deal.*
+- **Capability Statement Readiness Scanner (prototype).** An assessment of a company's capability statement across 10 procurement criteria, designed as an entry point to the platform.
 
-Behind the site, KNS runs on ChatGPT and Codex: a custom GPT for RFQ tracking and submission, solicitation analysis and quotations for high-end compute for federal agencies, a fixed seven-section quotation template, an independent checker agent before any deliverable, company governance, and a separate LinkedIn marketing agent. Quotations and client data stay private.
+**Stack.** Next.js, Vercel, Supabase, Claude Code. The platform source is private.
 
-### 4. BF Beauty and BF Beauty Studio
-**Status: Live** store at bestfriendbeauty.skin (Shopify).
+### 3. BF Beauty Studio
+**Live:** [YouTube channel](https://www.youtube.com/@bfbeautystudio) · [Creative portfolio](https://bf-beauty-studio.setarokn.chatgpt.site/) · [Skincare store](https://bestfriendbeauty.skin)
 
-Curated Korean skincare store. **BF Beauty Studio** is its creative and marketing arm: campaign creative, short-form video, product storytelling, UGC and AI-assisted production, with its own brand brief and a library of about 150 of its own images and videos. Around them: the Studio's campaign and portfolio site (a sandbox, not final) built with OpenAI's ChatGPT Sites and Codex (6 commits, September 2026: campaign videos, an inquiry form, product titles corrected against the store), a gated post builder that fetches the product live from the store and refuses to render unless every word on the image is the product page's own wording, and a weekly trend plan checked against the live catalog.
+BF Beauty Studio is a monetized YouTube channel with approximately 10,000 subscribers. Daily production includes two distinct long-form ambient streaming videos and one YouTube Short.
 
-### 5. Capability Statement Readiness Scanner
-**Status: Prototype, not live.** A free entry point for the KANSIQ Platform. A business uploads or pastes its capability statement and gets an IQ Score across 10 procurement levers that corporate and federal buyers screen for, with rewrite suggestions reserved for the paid plan. The first version was built in Overskill (an AI app builder). The scanner front end and scoring dashboard were then rebuilt in the platform's Next.js app, where they currently show a sample result while the AI scoring engine is connected. The route is switched off until launch.
+**AI application.** Multimodal AI generation, automated media engineering and independent quality assurance, with Google Gemini supporting YouTube operations and SEO. The studio also produces campaign creative, short-form video and product storytelling for its Korean skincare store.
 
-### 6. Digital products
-- **KANSIQ Partnership Bundle** (**Live**): a partnership system with 13 tools, a Target 100 Company Builder and 10 outreach emails. Sold through kansiq.com and marketplaces. Product content is not published here.
+**Stack.** Higgsfield (Wan 3.0), Stable Audio 3.0, Modal, RIFE, Demucs, FFmpeg, OpenCV, Claude Code, Google Gemini, Shopify, ChatGPT Sites.
 
-The listing images, covers and launch assets were produced with the pipelines above.
+### 4. AI operating architecture
+**In production:** [ai-operating-system](https://github.com/katherinesetaro/ai-operating-system)
 
-### 7. AI sales agent integration
-**Status: In development (private).** A customized deployment of [Harvey](https://github.com/ethanplusai/harvey) (MIT, by Ethan Rogers), an autonomous outbound sales agent that runs on a Claude Code subscription. My additions: multi-mailbox SMTP sending, Apollo lead imports, a site-facts collector, a Docker vault for credentials and a watchdog. Prospect data and targeting rules stay private.
+The founder-directed model behind all three businesses and their multi-brand content operation: OpenAI for business operations, Anthropic for application development and technical execution, and Google Gemini for research and independent verification.
 
-### 8. Context engineering and operating rules
-**Status: In use.** One rule index loaded into every Claude Code session by hooks, a per-message checklist, per-brand `BRAND.md` / `SOURCES.md` files, a persistent memory store, and a work board where each scheduled job must point to a proof file. Templates are in [multi-agent-content-ops](https://github.com/katherinesetaro/multi-agent-content-ops/tree/main/context).
+### 5. AI business development
+**Private deployment**
 
-## Tools and services I build with
+A customized implementation of [Harvey](https://github.com/ethanplusai/harvey) (MIT, by Ethan Rogers) for AI-assisted outbound business development, with extended email, lead data and credential security integrations.
 
-Claude Code (agents, skills, hooks, MCP), ChatGPT Codex, Modal (serverless GPU), Vercel, Supabase, Next.js, Shopify, Squarespace, Composio, Tavily, FFmpeg, OpenCV, faster-whisper, Fish Audio, Kie, RunComfy, Playwright.
+## Published engineering
+
+| Repository | Capability demonstrated | Status |
+|---|---|---|
+| [multi-agent-content-ops](https://github.com/katherinesetaro/multi-agent-content-ops) | Agent orchestration, governance controls and independent review | In production |
+| [seamless-loop-video](https://github.com/katherinesetaro/seamless-loop-video) | Long-form video engineering, GPU inference and compliance testing | In production |
+| [short-form-video-pipeline](https://github.com/katherinesetaro/short-form-video-pipeline) | Automated short-form production with quality and budget controls | In production |
+| [reverse-context](https://github.com/katherinesetaro/reverse-context) | Context engineering for technical and market research | In use |
+
+## Technology
+
+ChatGPT, Codex, Claude Code (agents, skills, hooks, MCP), Google Gemini, Modal, Vercel, Supabase, Next.js, Shopify, Squarespace, Composio, Tavily, FFmpeg, OpenCV, faster-whisper, Playwright, Higgsfield, Stable Audio, ACE-Step, Fish Audio, Kie, RunComfy.
